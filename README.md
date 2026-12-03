@@ -31,7 +31,7 @@ RISKGRAPH AI ASKS:
 
 MODERN PAYMENT FRAUD IS RARELY AN ISOLATED EVENT. 
 
-Fraudsters increasingly operate through networks of:
+FRAUDSTERS INCREASINGLY OPERATE THROUGH NETWORKS OF :
 
 Mule accounts
 Shared devices
