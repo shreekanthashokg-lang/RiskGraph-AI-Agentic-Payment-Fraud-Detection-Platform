@@ -381,7 +381,7 @@ CRITICAL
 
 risk cases.
 
-What The Agent Can Do
+WHAT OUR AGENT DO WHILE RUNNING
 
 ✅ Retrieve transaction details
 
