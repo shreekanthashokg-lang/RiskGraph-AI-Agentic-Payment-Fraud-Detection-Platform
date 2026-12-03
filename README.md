@@ -300,7 +300,7 @@ Customer_2 ── Device_A
 Customer_3 ── Device_A
 
 
-The graph engine identifies:
+THE GRAPH ENGINE IDENTIFIES :
 
 Connected Fraud Clusters
 Shared Devices
