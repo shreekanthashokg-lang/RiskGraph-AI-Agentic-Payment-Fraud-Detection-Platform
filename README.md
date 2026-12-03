@@ -135,7 +135,7 @@ SYNTHETIC Identity GROUPS
 
 APPARENTLY UNRELATED USERS CONNECTED THROUGH HIDDEN INFRASTRUCTURE.
 
-🏗 Architecture
+🏗 ARCHITECTURE
                     ┌──────────────────┐
                     │ Payment Event    │
                     └────────┬─────────┘
