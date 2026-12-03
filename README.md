@@ -94,7 +94,7 @@ Policy Search
 Evidence Collection Framework
 Governance
 
-What actions are allowed?
+WHAT ARE THE ACTIONS ALLOWED ?
 
 PERFORMED BY:
 
