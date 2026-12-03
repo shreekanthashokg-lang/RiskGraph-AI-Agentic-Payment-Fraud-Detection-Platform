@@ -324,7 +324,7 @@ High Amount
 IF amount > threshold
 THEN increase risk
 
-Beneficiary Risk
+RISK OF BENIFITS
 IF new_beneficiary = true
 THEN increase risk
 
