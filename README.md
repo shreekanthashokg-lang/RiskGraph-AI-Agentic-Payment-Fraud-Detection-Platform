@@ -210,8 +210,8 @@ PURPOSE:
 
 PREDICT FRAUD PROBABILITY USING TRANSACTION  behaviour and historical activity.
 
-Signals Used
-Transaction amount
+SIGNALS USED 
+TRANSITION AMOUNT
 Customer spending baseline
 Geographic mismatch
 Authentication failures
