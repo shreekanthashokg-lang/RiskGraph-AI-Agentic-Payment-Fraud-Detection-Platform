@@ -89,7 +89,7 @@ WHY IS IT RISKY?
 
 PERFORMED BY:
 
-AI Investigation Agent
+AI INVESTATION STAGE
 Policy Search
 Evidence Collection Framework
 Governance
