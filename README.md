@@ -251,7 +251,7 @@ F1 Score	0.76
 
 Purpose:
 
-Detect previously unseen fraud strategies.
+DETECTS PREVIOUSLY UNSEEN FRAUD STRATEGIES.
 
 Model:
 
