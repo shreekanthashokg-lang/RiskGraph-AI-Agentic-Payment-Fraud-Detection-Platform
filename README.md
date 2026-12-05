@@ -150,7 +150,7 @@ APPARENTLY UNRELATED USERS CONNECTED THROUGH HIDDEN INFRASTRUCTURE.
        ┌─────────────────────┴────────────────────┐
        ▼                                          ▼
 
- Feature Engineering                    Relationship Graph
+ FEATURE ENGINEERING                    RELATIONAL GRAPH
                                                   (NetworkX)
 
        ▼                                          ▼
