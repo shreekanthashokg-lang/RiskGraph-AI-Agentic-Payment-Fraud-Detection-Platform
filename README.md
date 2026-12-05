@@ -33,14 +33,14 @@ MODERN PAYMENT FRAUD IS RARELY AN ISOLATED EVENT.
 
 FRAUDSTERS INCREASINGLY OPERATE THROUGH NETWORKS OF :
 
-Mule accounts
-Shared devices
-Proxy infrastructure
+MULE ACCOUNNTS
+SHARED DEVICES
+PROXY INFRASTRUCTURE
 Synthetic identities
 Coordinated beneficiary networks
 Account takeover campaigns
 
-Consider THE FOLLOWING EXAMPLE:
+CONSIDRING THESE FOLLOWING EXAMPLE:
 
 Customer A ── DEVICE X
 Customer B ── DEVICE X
