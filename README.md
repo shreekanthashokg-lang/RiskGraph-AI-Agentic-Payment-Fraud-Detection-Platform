@@ -248,7 +248,7 @@ Recall	0.73
 F1 Score	0.76
 2. Behavioral Anomaly Detection
 
-Purpose:
+PURPOSE :
 
 DETECTS PREVIOUSLY UNSEEN FRAUD STRATEGIES.
 
