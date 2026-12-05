@@ -223,7 +223,6 @@ Shipping distance
 Payment channel
 Real Dataset Training
 
-Unlike many hackathon demos built entirely on synthetic data, RiskGraph AI trains on a real fraud dataset containing:
 
 299,695 transactions
 6,000 customers
