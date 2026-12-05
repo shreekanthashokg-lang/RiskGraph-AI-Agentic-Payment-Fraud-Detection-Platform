@@ -743,7 +743,7 @@ Audit Trail	Partial	✅
 Resilient Degradation	Limited	✅
 Final Takeaway
 
-RiskGraph AI is not just a fraud classifier.
+RISKGRAPH AI IS NOT JUST CLASSIFIER. 
 
 It is a complete AI-powered fraud detection, investigation, governance, and decision-support platform that combines machine learning, graph intelligence, anomaly detection, policy-aware AI, and mandatory human oversight.
 
