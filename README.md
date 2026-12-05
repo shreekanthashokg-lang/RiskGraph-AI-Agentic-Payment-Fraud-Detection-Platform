@@ -277,11 +277,11 @@ DETECT COORDINATED FRAUD ACTIVITY.
 
 Nodes:
 
-Customer
-Device
+CUSTOMER
+DEVICE
 IP Address
-Merchant
-Beneficiary
+MERCHANT
+BENIFICIARY
 
 
 Edges:
