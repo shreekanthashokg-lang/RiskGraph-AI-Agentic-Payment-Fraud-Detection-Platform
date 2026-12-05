@@ -201,7 +201,7 @@ APPARENTLY UNRELATED USERS CONNECTED THROUGH HIDDEN INFRASTRUCTURE.
 
                                          ▼
 
-                            Immutable Audit Trail
+                            IMMUATABLE AUDIT TRAIL 
 
 🔬 CORE COMPONENTS 
 1. MACHINE LEARNING RISK LAYER 
