@@ -119,7 +119,7 @@ FRAUD RINGS
 
 MANY CUSTOMERS SHARING THE SAME DEVICES.
 
-Mule Networks
+MULE NETWORKS
 
 MANY ACCOUNT TRANSFERRING FUNDS to A  COMMON BENEFICIARY.
 
@@ -155,7 +155,7 @@ APPARENTLY UNRELATED USERS CONNECTED THROUGH HIDDEN INFRASTRUCTURE.
 
        ▼                                          ▼
 
-   ML Risk Model                        Graph Risk Engine
+   ML RISK MODEL                        Graph Risk Engine
 
 (RandomForest/XGBoost)     (Shared Device/IP/Beneficiary Analysis)
 
