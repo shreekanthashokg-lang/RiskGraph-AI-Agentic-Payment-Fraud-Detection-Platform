@@ -257,9 +257,9 @@ Model:
 ISOLATION FOREST
 
 
-Detects:
+DETECTS:
 
-Spending spikes
+SPENDING SPIKES
 Abnormal velocity
 New behavior patterns
 Geographic anomalies
